@@ -2,7 +2,7 @@
 
 Personal portfolio built with Next.js (App Router) and Contentful, showcasing selected projects with a fully headless CMS-driven content structure.
 
-🔗 **Live:** [portfolio-ptomas.vercel.app](https://portfolio-ptomas.vercel.app)
+🔗 **Live:** [ptomas.dev](https://ptomas.dev)
 
 ---
 
